@@ -552,9 +552,11 @@
       "DC - SW",
       "MD - Montgomery",
       "MD - Prince George's",
+      "MD - Outer MD",
       "VA - Alexandria",
       "VA - Arlington",
-      "VA - Fairfax"
+      "VA - Fairfax",
+      "VA - Outer VA"
     ];
 
     const JURISDICTION_GROUPS = [
@@ -570,19 +572,21 @@
       },
       {
         label: "MD",
-        headings: ["MD - Montgomery", "MD - Prince George's"],
+        headings: ["MD - Montgomery", "MD - Prince George's", "MD - Outer MD"],
         shortLabels: {
           "MD - Montgomery": "Montgomery",
-          "MD - Prince George's": "Prince George's"
+          "MD - Prince George's": "Prince George's",
+          "MD - Outer MD": "Outer MD"
         }
       },
       {
         label: "VA",
-        headings: ["VA - Alexandria", "VA - Arlington", "VA - Fairfax"],
+        headings: ["VA - Alexandria", "VA - Arlington", "VA - Fairfax", "VA - Outer VA"],
         shortLabels: {
           "VA - Alexandria": "Alexandria",
           "VA - Arlington": "Arlington",
-          "VA - Fairfax": "Fairfax"
+          "VA - Fairfax": "Fairfax",
+          "VA - Outer VA": "Outer VA"
         }
       }
     ];
@@ -753,6 +757,14 @@
       if (q === "NW" || q === "NW DC" || q === "DC - NW" || q === "DC-NW") return "DC - NW";
       if (q === "SE" || q === "SE DC" || q === "DC - SE" || q === "DC-SE") return "DC - SE";
       if (q === "SW" || q === "SW DC" || q === "DC - SW" || q === "DC-SW") return "DC - SW";
+
+      if (q === "OUTER MD" || q === "MD - OUTER MD" || q === "MD - OUTER") {
+        return "MD - Outer MD";
+      }
+
+      if (q === "OUTER VA" || q === "VA - OUTER VA" || q === "VA - OUTER") {
+        return "VA - Outer VA";
+      }
 
       if (
         q.includes("MONTGOMERY") ||
