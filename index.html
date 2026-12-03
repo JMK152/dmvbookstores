@@ -233,7 +233,7 @@
     }
 
     #map {
-      height: 380px;
+      height: 430px;
       margin-bottom: 0.6rem;
       border: 1px solid #e4e4e7;
       border-radius: 6px;
@@ -515,12 +515,12 @@
     <h2 id="info-heading">Info</h2>
     <p>
       A directory of independent bookstores across the DMV inspired by
-      <a href="https://nycbookstores.org/" target="_blank" rel="noopener">nycbookstores.org</a>. I am not a web developer, just someone that likes books. 
+      <a href="https://nycbookstores.org/" target="_blank" rel="noopener">nycbookstores.org</a>. I am not a web developer, just someone that likes books.
       If you examine this site too closely you will find that it's actually just two smaller websites stacked on top of each other in a trench coat.
   <br />
       <br />
-    Ultimately, what gets included in "the DMV" is debatable. This site originally only included DC and counties/cities in VA and MD that are directly adjacent to DC's borders. After getting some feedback, 
-    I expanded to include anywhere you can drive from the center of DC in ~90 minutes. Is this arbitrary? Yes, but this definition seems to work best for the functioning of the site. 
+    Ultimately, what gets included in "the DMV" is debatable. This site originally only included DC and counties/cities in VA and MD that are directly adjacent to DC's borders. After getting some feedback,
+    I expanded to include anywhere you can drive from the center of DC in ~90 minutes. Is this arbitrary? Yes, but this definition seems to work best for the functioning of the site.
     </p>
     <br />
     <div id="updatesSection" class="updates-subsection" hidden>
@@ -1149,7 +1149,7 @@
 
       if (markers.length > 0) {
         const bounds = L.latLngBounds(markers.map(m => [m.lat, m.lng]));
-        map.fitBounds(bounds, { padding: [24, 24] });
+        map.fitBounds(bounds, { padding: [8, 8] });
       }
 
       const jumpNav = document.createElement("nav");
