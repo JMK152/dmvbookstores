@@ -233,7 +233,7 @@
     }
 
     #map {
-      height: 430px;
+      height: 380px;
       margin-bottom: 0.6rem;
       border: 1px solid #e4e4e7;
       border-radius: 6px;
@@ -839,7 +839,9 @@
 
     const map = L.map("map", {
       zoomControl: true,
-      scrollWheelZoom: false
+      scrollWheelZoom: false,
+      zoomSnap: 0.25,
+      zoomDelta: 0.5
     }).setView([38.9072, -77.0369], 11);
 
     let activeTileLayer = null;
@@ -1149,7 +1151,7 @@
 
       if (markers.length > 0) {
         const bounds = L.latLngBounds(markers.map(m => [m.lat, m.lng]));
-        map.fitBounds(bounds, { padding: [8, 8] });
+        map.fitBounds(bounds, { padding: [4, 4] });
       }
 
       const jumpNav = document.createElement("nav");
