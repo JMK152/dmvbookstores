@@ -839,7 +839,7 @@
 
     const map = L.map("map", {
       zoomControl: true,
-      scrollWheelZoom: false,
+      scrollWheelZoom: true,
       zoomSnap: 0.25,
       zoomDelta: 1
     }).setView([38.9072, -77.0369], 11);
@@ -1014,11 +1014,6 @@
 
     function syncFullscreenUi() {
       const active = isMapFullscreen();
-      if (active) {
-        map.scrollWheelZoom.enable();
-      } else {
-        map.scrollWheelZoom.disable();
-      }
       if (fullscreenBtn) {
         fullscreenBtn.setAttribute("aria-pressed", active ? "true" : "false");
         fullscreenBtn.title = active ? "Exit full screen" : "Full screen";
